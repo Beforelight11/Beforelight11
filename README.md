@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+<img src="assets/banner.svg" alt="Gabrielle Rivera – IT Support & Healthcare IT" width="100%">
 <!--
 **Beforelight11/Beforelight11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
