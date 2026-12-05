@@ -20,5 +20,5 @@
     <circle cx="850" cy="60" r="7"/><circle cx="760" cy="165" r="7"/>
   </g>
   <text x="40" y="95" class="name">Gabrielle Rivera</text>
-  <text x="40" y="135" class="role">IT Support · Healthcare IT · Aspiring SysAdmin<tspan class="dot"> _</tspan></text>
+  <text x="40" y="135" class="role">IT Support · Healthcare IT <tspan class="dot"> _</tspan></text>
 </svg>
